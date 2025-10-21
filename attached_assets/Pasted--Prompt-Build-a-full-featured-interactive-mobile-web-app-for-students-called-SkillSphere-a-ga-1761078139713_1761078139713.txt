@@ -1,0 +1,61 @@
+💡 Prompt:
+Build a full-featured interactive mobile/web app for students called "SkillSphere" — a gamified platform that helps students discover contests, connect with peers, learn through curated roadmaps, and access mentorship and scholarships.
+🧭 Core Features to Implement:
+🏆 1. Contest Hub
+A regularly updated feed showing upcoming contests across different fields — Olympiads, Arts, Sports, Coding, Debates, and more.
+Students can filter contests by:
+Category (STEM, Arts, Sports, etc.)
+Age group or class
+Registration status (open/closed)
+Each contest card should show:
+Title, date, eligibility, prizes, and a “Register” button.
+Push notifications or alerts for new contests in selected fields.
+👥 2. Find Connections (Student Network)
+A social feed showing student profiles (like LinkedIn but for students).
+Clicking on a profile opens their Student Portfolio Page:
+Profile photo, name, class, school/university.
+Achievements, Projects, Experience, and Skills sections.
+Portfolio uploads (images, certificates, etc.)
+“Connect” and “Message” buttons.
+Include GitHub/LeetCode-style streak system showing daily learning or activity streak (e.g., “7-day learning streak 🔥”).
+Add gamified badges for milestones like:
+“Contest Champion” 🏅
+“Top Learner” 📘
+“Community Helper” 🤝
+🎓 3. Learning Page
+Categorized by fields — e.g., “Coding”, “Music”, “Design”, “Robotics”, “Public Speaking”, etc.
+Each field has video-based roadmaps, showing:
+Learning stages (Beginner → Intermediate → Expert)
+Curated resources (YouTube links, blogs, projects)
+Include progress tracking and XP (experience points) for completing modules.
+“Opportunities” section under each field — e.g., “Hackathons for beginners in coding”.
+💰 4. Scholarships Section
+Curated list of scholarships available nationally/internationally.
+Filters:
+Academic level (School, College, Graduate)
+Country
+Deadline
+Option to save/bookmark scholarships.
+🧑‍🏫 5. Mentorship Page
+List of verified mentors in different fields (industry experts, seniors, alumni).
+Each mentor profile includes:
+Bio, area of expertise, achievements, and contact option.
+“Book a Session” feature with time slots.
+Include mentorship badges (e.g., “Top Mentor”, “Trusted by 100+ learners”).
+🎮 Gamification Ideas:
+XP Points: Earn XP for completing learning tasks, joining contests, connecting with peers, etc.
+Level System: “Rookie”, “Explorer”, “Achiever”, “Pro”, etc.
+Daily Streak Tracker: Encourage consistent learning or participation.
+Leaderboards: Show top active students and achievers weekly.
+Achievement Badges: For winning contests, completing learning paths, or helping peers.
+🎨 Design Style:
+Clean, youthful, and futuristic UI (like Duolingo + LinkedIn).
+Use soft gradients, animated cards, and progress bars.
+Include Lottie animations for achievements/unlocks.
+⚙️ Technical Suggestions (if generating code):
+Frontend: React / Flutter
+Backend: Node.js + Express
+Database: MongoDB (for flexible student data and contests)
+Realtime: Firebase or Socket.io (for messaging and streak tracking)
+Gamification: XP tracking model in DB, updated on every activity.
+AI Suggestions (optional): Recommend contests or learning paths based on user profile.
